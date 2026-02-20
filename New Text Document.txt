@@ -1,0 +1,41 @@
+Code Cafe Hub - Youtube Chanel
+By>> Tharusha S. Bandara
+------------------------------------------------------------
+2026-02 Security Update (KB5077181) (26200.7840)
+❌ Install error – 0x800f0991
+
+ERROR FIX--------->
+----------------------------------------
+⚠️ Important:
+
+Internet ON
+
+25GB+ free space
+
+Antivirus temporary disable කරන්න
+---------------------------------------
+DISM /Online /Cleanup-Image /RestoreHealth
+100% වෙන්න ඉන්න (10–20 minutes)
+
+Finish උනාම PC restart කරන්න.
+---------------------------------------
+sfc /scannow
+100% complete වෙනකම් ඉන්න.
+
+Restart කරන්න.
+---------------------------------------
+net stop wuauserv
+net stop bits
+net stop cryptsvc
+net stop msiserver
+
+ren C:\Windows\SoftwareDistribution SoftwareDistribution.old
+ren C:\Windows\System32\catroot2 catroot2.old
+ඊළඟට services restart කරන්න:
+
+net start wuauserv
+net start bits
+net start cryptsvc
+net start msiserver
+
+PC Restart කරන්න
